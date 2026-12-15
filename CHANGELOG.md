@@ -2,6 +2,28 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.21.13](https://github.com/agrc/parole-and-probation/compare/v1.21.12...v1.21.13) (2026-12-15)
+
+
+### Features
+
+* add offender location to side panel ([aa2c42a](https://github.com/agrc/parole-and-probation/commit/aa2c42a941d73fb84b1e7b052db13b6b26dc05a8)), refs [#484](https://github.com/agrc/parole-and-probation/issues/484)
+
+
+### Bug Fixes
+
+* change region filter label from 1 -&gt; 2 ([e28f236](https://github.com/agrc/parole-and-probation/commit/e28f236f9b9d0627ddef6470ccc132e8853d092a)), refs [#481](https://github.com/agrc/parole-and-probation/issues/481)
+* migrate to official utah header and footer ([9e2f9b4](https://github.com/agrc/parole-and-probation/commit/9e2f9b47937aed594ef8d6a1914fcba80a7942a6))
+* prevent caching of old arcgis assets by service worker ([aad9d40](https://github.com/agrc/parole-and-probation/commit/aad9d40871c4c4f3ac388176f98ad0620fedf879))
+
+
+### Dependencies
+
+* **app:** major upgrade Tailwind and ArcGIS dependencies ([e66e6c1](https://github.com/agrc/parole-and-probation/commit/e66e6c1101a9f1ab477f0f199ba623ca8e8efd28))
+* bump npm dependencies 🌲 ([4a414c0](https://github.com/agrc/parole-and-probation/commit/4a414c050107efaae2fbaa2c5bad0f45aa03891a))
+* bump NPM dependencies 🌲 ([fdaa221](https://github.com/agrc/parole-and-probation/commit/fdaa22130ec9cdd7a0deca385b407c6dec9d419a))
+* other major NPM dependency bumps ([0bbd14e](https://github.com/agrc/parole-and-probation/commit/0bbd14edeec7e03b51ff621b46f0a8daa0c4384f))
+
 ## [1.22.0-rc.2](https://github.com/agrc/parole-and-probation/compare/v1.22.0-rc.1...v1.22.0-rc.2) (2026-11-09)
 
 
