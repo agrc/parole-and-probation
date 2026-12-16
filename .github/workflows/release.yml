@@ -205,8 +205,8 @@ jobs:
         uses: agrc/service-now-worknote-action@v2
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          username: ${{ secrets.SN_USERNAME }}
-          password: ${{ secrets.SN_PASSWORD }}
+          client-id: ${{ secrets.SN_CLIENT_ID }}
+          client-secret: ${{ secrets.SN_CLIENT_SECRET }}
           instance-name: ${{ secrets.SN_INSTANCE }}
           table-name: ${{ secrets.SN_TABLE }}
           system-id: ${{ secrets.SN_SYS_ID }}
