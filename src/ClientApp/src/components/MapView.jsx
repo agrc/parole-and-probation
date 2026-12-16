@@ -37,12 +37,13 @@ const ReactMapView = ({ filter, mapDispatcher, zoomToGraphic, definitionExpressi
   const mirror = useRef(null);
   const displayedZoomGraphic = useRef(null);
   const [mapView, setMapView] = useState(null);
+  const [layerViewReady, setLayerViewReady] = useState(false);
   const [appliedFilter, setAppliedFilter] = useState('');
   const withService = useNavigatorStatus();
 
   const setFilters = useCallback(async (where, isFilter) => {
-    if (!offenders.current || !view.current) {
-      Console('MapView:offenders or view are not ready');
+    if (!offenders.current || !view.current || !layerViewReady) {
+      Console('MapView:offenders, view, or layer view are not ready');
 
       return;
     }
@@ -89,7 +90,7 @@ const ReactMapView = ({ filter, mapDispatcher, zoomToGraphic, definitionExpressi
         Console(`MapView:updating feature layer definition expression ${filter}`);
       }
     }
-  }, []);
+  }, [layerViewReady]);
 
   const identify = useCallback(
     async (where) => {
@@ -243,14 +244,19 @@ const ReactMapView = ({ filter, mapDispatcher, zoomToGraphic, definitionExpressi
     }
 
     let cancelled = false;
+    setLayerViewReady(false);
     const map = new EsriMap();
     mapComponent.current.map = map;
     mapComponent.current.extent = utahMercatorExtent;
 
     const initializeMap = async () => {
       await mapComponent.current.viewOnReady();
+      if (cancelled || !mapComponent.current) {
+        return;
+      }
+
       const mapView = mapComponent.current.view;
-      if (cancelled || !mapView) {
+      if (!mapView) {
         return;
       }
 
@@ -273,7 +279,12 @@ const ReactMapView = ({ filter, mapDispatcher, zoomToGraphic, definitionExpressi
       map.add(offenders.current);
 
       mapView.whenLayerView(offenders.current).then((lv) => {
+        if (cancelled) {
+          return;
+        }
+
         layerView.current = lv;
+        setLayerViewReady(true);
 
         mirror.current = new FeatureLayer({
           source: [],
