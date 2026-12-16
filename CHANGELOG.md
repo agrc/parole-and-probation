@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.22.0-rc.4](https://github.com/agrc/parole-and-probation/compare/v1.22.0-rc.3...v1.22.0-rc.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* preserve map view filters ([4954d48](https://github.com/agrc/parole-and-probation/commit/4954d483e00e760e1ac8f55c7ce6db37b702fce6))
+
 ## [1.22.0-rc.3](https://github.com/agrc/parole-and-probation/compare/v1.21.13...v1.22.0-rc.3) (2026-12-16)
 
 
