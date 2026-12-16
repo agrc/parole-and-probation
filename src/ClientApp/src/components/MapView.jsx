@@ -84,7 +84,6 @@ const ReactMapView = ({ filter, mapDispatcher, zoomToGraphic, definitionExpressi
 
         setAppliedFilter(filter);
       } else {
-        layerView.current.filter = null; // does this need to be reset?
         offenders.current.definitionExpression = filter;
 
         Console(`MapView:updating feature layer definition expression ${filter}`);
