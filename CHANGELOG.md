@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.21.14](https://github.com/agrc/parole-and-probation/compare/v1.21.13...v1.21.14) (2026-12-17)
+
+
+### Bug Fixes
+
+* ensure layer view readiness before applying filters in MapView ([7b371b8](https://github.com/agrc/parole-and-probation/commit/7b371b8f84bcef3642bfb4e40892a7f5818b0d8b))
+* preserve map view filters ([8bcbf21](https://github.com/agrc/parole-and-probation/commit/8bcbf21116e539f84e75f57fe6ccb6dcb4b7ce46))
+
 ## [1.22.0-rc.4](https://github.com/agrc/parole-and-probation/compare/v1.22.0-rc.3...v1.22.0-rc.4) (2026-12-16)
 
 
